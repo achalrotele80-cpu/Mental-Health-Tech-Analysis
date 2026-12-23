@@ -1,0 +1,4 @@
+Relationship,Chi_Square,P_Value,Cramers_V,Significance
+Family History vs Treatment,178.26676666565783,1.1584182294491328e-40,0.3762896982196369,Significant
+Benefits vs Treatment,64.8385903480411,8.326816588490713e-15,0.22693627246817175,Significant
+Mental Health Consequence vs Observed Consequence,70.23446813627513,5.60762579084122e-16,0.23619042299474413,Significant
